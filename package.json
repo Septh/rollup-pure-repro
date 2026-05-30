@@ -1,0 +1,8 @@
+{
+  "name": "rollup-pure-repro",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "rollup": "^4.60.4"
+  }
+}
